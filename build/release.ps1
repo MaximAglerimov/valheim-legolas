@@ -6,6 +6,7 @@
     Produces dist\Legolas-<version>.zip with the layout:
         Legolas/Legolas.dll
         Legolas/README.txt
+        Legolas/LICENSE.txt
     Vortex (Valheim extension) installs the folder containing the DLL into BepInEx\plugins\Legolas.
     Manual install: extract the Legolas folder into BepInEx\plugins.
 
@@ -68,6 +69,7 @@ Add-Type -AssemblyName System.IO.Compression.FileSystem
 $entries = [ordered]@{
     'Legolas/Legolas.dll' = $dll
     'Legolas/README.txt'  = Join-Path $repoRoot 'build\README.txt'
+    'Legolas/LICENSE.txt' = Join-Path $repoRoot 'LICENSE'
 }
 
 $zip = [System.IO.Compression.ZipFile]::Open($zipPath, [System.IO.Compression.ZipArchiveMode]::Create)

@@ -55,6 +55,10 @@ powershell -ExecutionPolicy Bypass -File build\release.ps1
 Creates `dist\Legolas-<version>.zip` ready for upload. The script checks that the version in
 `Legolas.csproj` matches `LegolasPlugin.ModVersion`.
 
+## License
+
+[MIT](LICENSE)
+
 ## How it works
 
 - `SetControlsPatch` (prefix on `Player.SetControls`): with a bow equipped, captures LMB/RMB and hides them from vanilla (no block on RMB, no direct draw on LMB).

@@ -26,3 +26,6 @@ Configuration Manager (F1):
 - Enabled        Enable/disable the mod.
 - AimTime        Aiming time before shooting, 2.0 - 3.0 s, step 0.1. Default 3.0.
 - BurstDrawTime  Draw time between auto-fire shots, 0.2 - 2.0 s, step 0.1. Default 0.2.
+
+LICENSE
+MIT, see LICENSE.txt.

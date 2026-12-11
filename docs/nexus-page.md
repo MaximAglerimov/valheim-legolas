@@ -15,9 +15,8 @@ paste it into the description field in BBCode/source mode.
 - **File description:** Initial release.
 - **Images:** at least one; a GIF/video of a burst works best.
 - **Permissions:** decide "AI Training/Tool Usage" and "Forks/Parallel Versions" (default "Ask Me").
-- **AI disclosure:** TODO (owner decision) - the code was largely written with an AI assistant (Claude).
-  Nexus 2026 policy: "AI-Generated Content" if AI produced the majority of the code;
-  "AI Assisted" requires listing tools, what exactly is AI output, and development history.
+- **AI disclosure:** tag **"AI-Generated Content"** - the majority of the code was written by an AI
+  assistant (Claude); the mod concept and gameplay design, in-game testing and tuning were done by the author.
 - **Source code link (optional):** link to the public repository, if published.
 
 ## Description (BBCode)
